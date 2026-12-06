@@ -15,6 +15,8 @@ export interface Role {
   /** Omitted when the source does not give dates (e.g. Upscale Valley). */
   dates?: string;
   points: string[];
+  /** A published report from this role, linked by its title. */
+  report?: { title: string; note: string; href: string };
 }
 
 export interface Kpi {

@@ -639,3 +639,14 @@ html[data-mode='maps'] .text-link {
     transition: none;
   }
 }
+
+.mp-report {
+  margin-top: 0.75rem;
+  max-width: 44rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.mp-report cite {
+  font-style: italic;
+}

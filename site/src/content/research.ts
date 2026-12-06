@@ -51,6 +51,11 @@ export const researchExperience: Role[] = [
       'Interviews with residents about the facilities available to each abadi.',
       'Cleaned and validated survey data and finalised the reports.',
     ],
+    report: {
+      title: 'Permanent Impermanence',
+      note: 'Katchi abadis and the crisis of forced evictions, displacement and low-income housing in Islamabad (2025).',
+      href: 'https://aurpk.org/reports',
+    },
   },
   {
     org: 'Surveys on bilingualism and creativity',

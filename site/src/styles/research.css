@@ -209,3 +209,14 @@ html[data-mode='research'] .text-link {
     padding-block: 0.75rem;
   }
 }
+
+.rs-report {
+  margin-top: 0.75rem;
+  max-width: 44rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.rs-report cite {
+  font-style: italic;
+}

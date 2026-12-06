@@ -98,6 +98,16 @@ export function ResearchPage() {
                 ))}
               </ul>
             )}
+            {r.report && (
+              <p className="rs-report">
+                Report:{' '}
+                <a className="text-link" href={r.report.href} rel="noopener" target="_blank">
+                  <cite>{r.report.title}</cite>
+                  <span className="sr-only-text"> (opens in a new tab)</span>
+                </a>
+                . {r.report.note}
+              </p>
+            )}
             {r.org.startsWith('Sustainable') && (
               <Note>Publications written at SDPI are listed under §3.</Note>
             )}
